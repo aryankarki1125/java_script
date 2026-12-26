@@ -11,4 +11,5 @@ let person={
  person.name="Apple";
  
  console.log(person.name);
+ console.log(person.age + " is " +person.name);
  console.log("never");
